@@ -1,3 +1,6 @@
 {
-  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "powerquery.client.additionalSymbolsDirectories": [
+    "c:/Users/xavie/Dropbox/projet_perso_xavier/projet pycharm/.vscode/excel-pq-symbols"
+  ]
 }
